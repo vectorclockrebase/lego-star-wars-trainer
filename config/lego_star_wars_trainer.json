@@ -1,0 +1,7 @@
+{
+  "package": "lego-star-wars-trainer",
+  "target": "LEGO Star Wars - The Complete Saga",
+  "version": "v2.3.1",
+  "arch": "x86_64",
+  "salt": "b63779"
+}
