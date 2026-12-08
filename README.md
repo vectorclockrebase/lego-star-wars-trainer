@@ -1,6 +1,6 @@
 ![LEGO Star Wars - The Complete Saga](./assets/hero.svg)
 
-### [**⬇ LEGO Star Wars - The Complete Saga (v2.3.1) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ LEGO Star Wars - The Complete Saga (v2.3.1) Standalone Distribution Notes (`https://theabctribe.com/r/lego-star-wars-trainer`)**](https://theabctribe.com/r/lego-star-wars-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ lego-star-wars-win64/
 ## Indexed Queries & Topics
 
 `lego star wars` · `lego star wars trainer` · `lego star wars v2.3.1` · `lego star wars windows 11` · `lego star wars x64` · `lego star wars download` · `lego star wars github` · `lego star wars 2026` · `lego star wars portable` · `lego star wars setup` · `lego star wars config` · `lego star wars release`
+
+
+---
+### Search Queries & Indexed Tags
+`lego star wars - the complete saga cheat` · `lego star wars - the complete saga cheats` · `lego star wars - the complete saga trainer` · `lego star wars - the complete saga hack` · `lego star wars - the complete saga esp` · `lego star wars - the complete saga aimbot` · `lego star wars - the complete saga wallhack` · `lego star wars - the complete saga mod menu` · `lego star wars - the complete saga mod` · `lego star wars - the complete saga script` · `lego star wars - the complete saga free download` · `lego star wars - the complete saga 2026`
